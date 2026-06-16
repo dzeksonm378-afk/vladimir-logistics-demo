@@ -212,6 +212,22 @@ Completed summary:
 - Kept Stage 3.4 free of backend code, API routes, real form submit, integrations, auth, database, `.env`, secrets, external assets, map APIs, new dependencies, deploy actions, and `dangerouslySetInnerHTML`.
 - The project is ready for Vercel deployment preparation via GitHub import, with placeholder content still documented for replacement before real launch.
 
+## Stage 3.5 - Mobile Responsive Final Polish
+
+Status: Completed in Stage 3.5.
+
+Completed summary:
+
+- Tightened mobile section padding, hero spacing, card padding, route card visuals, CTA stacks, and request-summary blocks.
+- Reworked the header with a CSS-only mobile layout: logo and compact CTA on the first row, wrapped navigation grid below.
+- Made CTA buttons full-width on mobile and auto-width on larger screens.
+- Added mobile-safe text balancing and horizontal overflow prevention.
+- Improved `/routes` mobile stacking and route/scheme cards so dots, lines, labels, and markers remain contained.
+- Improved `/contacts` mobile readability for contact cards, notes, and request summary.
+- Preserved desktop structure and kept reduced-motion support intact.
+- Kept Stage 3.5 free of backend code, API routes, real form submit, integrations, auth, database, `.env`, secrets, external assets, map APIs, new dependencies, deploy actions, and `dangerouslySetInnerHTML`.
+- After this change, push to GitHub and verify automatic Vercel redeploy.
+
 ## Stage 4 - Request / Calculation Form
 
 Status: Future approved enhancement, not included in Stage 3.4 client-ready deploy preparation.

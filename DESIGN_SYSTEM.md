@@ -46,6 +46,7 @@ Usage:
 - Do not use negative letter spacing.
 - Keep line lengths controlled for readability.
 - Stage 3.4 keeps the homepage hero large, but inner page heroes should be more compact so long Russian headings wrap cleanly.
+- Stage 3.5 uses smaller mobile headings and balanced wrapping so 375-430px screens do not create harsh one-word lines.
 
 Possible future font direction:
 
@@ -65,6 +66,8 @@ Possible future font direction:
 - Route visuals should remain CSS-only until licensed maps or custom assets are approved.
 - Stage 3.4 route panels should use safe inner insets so dots, labels, lines, and moving markers never clip at card edges.
 - `/routes` popular routes and direction scheme should align from a clean `items-start` desktop grid and stack predictably on mobile.
+- Stage 3.5 mobile sections should use tighter padding, one-column cards, full-width stacked CTAs, and no horizontal overflow.
+- Mobile header should stay CSS-only: logo and compact CTA first, navigation as a simple wrapped/grid row without client state.
 
 ## Components Direction
 
@@ -81,6 +84,7 @@ Possible future font direction:
 - Secondary buttons: outline or quiet filled style.
 - Button labels should be action-oriented: `Рассчитать перевозку`, `Обсудить маршрут`, `Получить консультацию`.
 - Buttons must keep visible focus states and enough tap area on mobile.
+- On mobile, primary and secondary CTAs may span full width; on larger screens they return to content width.
 
 ### Forms
 

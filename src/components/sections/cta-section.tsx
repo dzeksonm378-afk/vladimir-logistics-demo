@@ -24,11 +24,11 @@ export function CtaSection({
   return (
     <Section variant="muted">
       <Container>
-        <div className="premium-card-muted relative overflow-hidden p-6 sm:p-8 lg:p-10">
-          <div className="absolute right-0 top-0 h-full w-2 bg-[var(--color-accent)]" />
+        <div className="premium-card-muted relative overflow-hidden p-5 sm:p-8 lg:p-10">
+          <div className="absolute right-0 top-0 h-full w-1.5 bg-[var(--color-accent)] sm:w-2" />
           <div className="max-w-3xl">
             <p className="section-kicker">Следующий шаг</p>
-            <h2 className="mt-4 text-3xl font-black sm:text-4xl">{title}</h2>
+            <h2 className="text-balanced mt-4 text-2xl font-black sm:text-4xl">{title}</h2>
             <p className="mt-4 text-base leading-7 text-[var(--color-metal-gray)]">{description}</p>
           </div>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 type ButtonLinkProps = {
   children: ReactNode;
   href: string;
+  className?: string;
   variant?: "primary" | "secondary";
 };
 
@@ -14,10 +15,10 @@ const variantClassName = {
     "border border-[var(--color-border)] bg-white text-[#151a1f] hover:border-[var(--color-metal-gray)] hover:bg-[var(--color-surface)]",
 };
 
-export function ButtonLink({ children, href, variant = "primary" }: ButtonLinkProps) {
+export function ButtonLink({ children, href, className = "", variant = "primary" }: ButtonLinkProps) {
   return (
     <Link
-      className={`inline-flex min-h-11 items-center justify-center rounded-md px-5 py-3 text-center text-sm font-bold transition-colors ${variantClassName[variant]}`}
+      className={`inline-flex min-h-11 w-full max-w-full items-center justify-center rounded-md px-5 py-3 text-center text-sm font-bold leading-5 transition-colors sm:w-auto ${variantClassName[variant]} ${className}`}
       href={href}
     >
       {children}

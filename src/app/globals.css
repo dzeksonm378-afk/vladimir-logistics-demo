@@ -26,12 +26,14 @@
 html {
   background: var(--color-surface);
   color: var(--color-graphite);
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   min-width: 320px;
+  overflow-x: clip;
   background:
     linear-gradient(180deg, rgb(247 248 250 / 0.72), rgb(255 255 255 / 0.96) 34rem),
     var(--color-surface);
@@ -93,12 +95,24 @@ a {
   text-wrap: pretty;
 }
 
+.text-balanced {
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
 .route-track {
   --route-axis: 50%;
-  --route-start: 1.25rem;
-  --route-end: calc(100% - 1.25rem);
+  --route-start: 1.5rem;
+  --route-end: calc(100% - 1.5rem);
   position: relative;
   overflow: visible;
+}
+
+@media (min-width: 640px) {
+  .route-track {
+    --route-start: 1.25rem;
+    --route-end: calc(100% - 1.25rem);
+  }
 }
 
 .route-track::after {

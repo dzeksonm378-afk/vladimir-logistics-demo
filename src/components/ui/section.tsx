@@ -14,7 +14,7 @@ const variantClassName = {
 
 export function Section({ children, className = "", variant = "default" }: SectionProps) {
   return (
-    <section className={`py-16 sm:py-20 lg:py-24 ${variantClassName[variant]} ${className}`}>
+    <section className={`py-12 sm:py-16 lg:py-24 ${variantClassName[variant]} ${className}`}>
       {children}
     </section>
   );

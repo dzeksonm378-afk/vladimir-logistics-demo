@@ -21,15 +21,15 @@ export function ServicesGrid({ title, description, services, variant = "default"
       <Container>
         <div className="max-w-3xl">
           <p className="section-kicker">Услуги</p>
-          <h2 className="mt-4 text-3xl font-black sm:text-4xl">{title}</h2>
+          <h2 className="text-balanced mt-4 text-2xl font-black sm:text-4xl">{title}</h2>
           <p className="mt-4 text-base leading-7 text-[var(--color-metal-gray)]">{description}</p>
         </div>
 
-        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:mt-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-5">
           {services.map((service, index) => (
-            <article className="premium-card group p-6 transition-transform hover:-translate-y-1" key={service.title}>
+            <article className="premium-card group min-w-0 p-5 transition-transform hover:-translate-y-1 sm:p-6" key={service.title}>
               <div className="flex items-start justify-between gap-4">
-                <h3 className="text-xl font-black">{service.title}</h3>
+                <h3 className="text-lg font-black leading-tight sm:text-xl">{service.title}</h3>
                 <span className="rounded-full bg-[var(--color-accent-soft)] px-3 py-1 text-xs font-black text-[var(--color-deep-steel)]">
                   {String(index + 1).padStart(2, "0")}
                 </span>

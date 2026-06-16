@@ -27,18 +27,18 @@ export function FormSummarySection({
         <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
           <div>
             <p className="section-kicker">Заявка на расчёт</p>
-            <h2 className="mt-4 text-3xl font-black sm:text-4xl">{title}</h2>
+            <h2 className="text-balanced mt-4 text-2xl font-black sm:text-4xl">{title}</h2>
             <p className="mt-4 text-base leading-7 text-[var(--color-metal-gray)]">{description}</p>
             <p className="mt-5 rounded-md border border-[var(--color-border)] bg-white p-4 text-sm font-semibold leading-6 text-[var(--color-deep-steel)] shadow-[0_8px_24px_rgb(21_26_31_/_0.05)]">
               {supportNote}
             </p>
           </div>
 
-          <div className="premium-card bg-white p-5 sm:p-6">
-            <div className="mb-5 flex items-center justify-between gap-4 border-b border-[var(--color-border)] pb-4">
+          <div className="premium-card min-w-0 bg-white p-5 sm:p-6">
+            <div className="mb-5 flex flex-col items-start gap-3 border-b border-[var(--color-border)] pb-4 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <div>
                 <p className="text-sm font-bold text-[var(--color-metal-gray)]">Данные для расчёта</p>
-                <p className="mt-1 text-xl font-black">Заявка на расчёт</p>
+                <p className="mt-1 text-lg font-black sm:text-xl">Заявка на расчёт</p>
               </div>
               <span className="rounded-full bg-[var(--color-accent-soft)] px-3 py-1 text-xs font-black text-[var(--color-deep-steel)]">
                 подготовка

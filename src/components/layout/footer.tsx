@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/container";
 export function Footer() {
   return (
     <footer className="border-t border-white/10 bg-[var(--color-graphite)] text-white">
-      <Container className="grid gap-10 py-12 md:grid-cols-[1.15fr_0.8fr_1fr]">
+      <Container className="grid gap-8 py-10 md:grid-cols-[1.15fr_0.8fr_1fr] md:gap-10 md:py-12">
         <div>
           <div className="inline-flex items-center gap-3">
             <span className="flex h-10 w-10 items-center justify-center rounded-md border border-white/15 bg-white/10 text-sm font-black text-[var(--color-accent)]">

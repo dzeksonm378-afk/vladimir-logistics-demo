@@ -1,12 +1,12 @@
 # Vector Logistics Demo
 
-Stage 3.4 client-ready visual cleanup for a future five-page logistics company demo website.
+Stage 3.5 mobile responsive polish for a future five-page logistics company demo website.
 
 The current public-facing brand shown in the UI is **Logistics**. Earlier Stage 0 planning used **Vector Logistics / Вектор Логистик** as a temporary placeholder brand; all brand, contacts, routes, metrics, copy, and legal references still need approved client data before real launch.
 
 ## Current Status
 
-The project is currently in **Stage 3.4 - Final Client-Ready Visual Cleanup**.
+The project is currently in **Stage 3.5 - Mobile Responsive Final Polish**.
 
 At this stage, the repository contains a minimal Next.js App Router project with TypeScript, Tailwind CSS, ESLint, five visually polished routes, reusable premium section components, and centralized commercial placeholder content. It intentionally does not contain a real request form, backend, auth, API routes, database, deployment setup, or real integrations.
 
@@ -80,6 +80,16 @@ Current stack:
 - Reworked the `/routes` routes/scheme section so columns align cleanly on desktop and stack neatly on mobile.
 - Removed technical public UI wording from source-rendered pages while keeping documentation honest about temporary content.
 - Added no backend, API routes, integrations, form submit, external assets, or dependencies.
+
+## Stage 3.5 Mobile Responsive Polish
+
+- Tightened mobile section padding, headings, cards, CTA stacks, and vertical rhythm.
+- Reworked the header into a CSS-only mobile layout with logo, compact CTA, and a wrapped navigation grid.
+- Reduced hero heading sizes on small screens and kept hero visual panels below text with safer sizing.
+- Improved `/routes` mobile cards and scheme spacing so route visuals stay inside their cards.
+- Improved `/contacts` mobile cards and request summary spacing.
+- Added overflow prevention for the page and kept `prefers-reduced-motion` behavior intact.
+- Added no backend, API routes, integrations, external assets, client state, or dependencies.
 
 ## Development Commands
 
@@ -180,6 +190,14 @@ The current brand, contacts, email, address, route examples, metrics, copy, serv
 - `src/components/sections/form-summary-section.tsx` - neutral request data summary naming.
 - `src/app/` and `src/data/siteContent.ts` - public wording cleanup and page-specific copy updates.
 
-## Next Step After Stage 3.4
+## Stage 3.5 Files
 
-Vercel deployment preparation via GitHub import. Before a real client launch, replace placeholder brand details, contacts, route examples, legal text, and service claims with verified company-approved data.
+- `src/app/globals.css` - horizontal overflow guard and mobile text wrapping helper.
+- `src/components/layout/header.tsx` - CSS-only mobile header/nav/CTA layout.
+- `src/components/ui/section.tsx` and `src/components/ui/button-link.tsx` - mobile spacing and full-width stacked buttons.
+- `src/components/sections/` - mobile card, hero, route, contact, CTA, and request-summary refinements.
+- `src/app/about/page.tsx` - mobile spacing and heading refinements for custom sections.
+
+## Next Step After Stage 3.5
+
+Commit changes, push to GitHub, and verify the automatic Vercel redeploy. Before a real client launch, replace placeholder brand details, contacts, route examples, legal text, and service claims with verified company-approved data.

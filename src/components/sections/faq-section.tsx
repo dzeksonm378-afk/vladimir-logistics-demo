@@ -18,14 +18,14 @@ export function FaqSection({ title, description, items }: FaqSectionProps) {
       <Container>
         <div className="max-w-3xl">
           <p className="section-kicker">FAQ</p>
-          <h2 className="mt-4 text-3xl font-black sm:text-4xl">{title}</h2>
+          <h2 className="text-balanced mt-4 text-2xl font-black sm:text-4xl">{title}</h2>
           <p className="mt-4 text-base leading-7 text-[var(--color-metal-gray)]">{description}</p>
         </div>
 
-        <div className="mt-10 grid gap-4">
+        <div className="mt-8 grid gap-4 sm:mt-10">
           {items.map((item) => (
-            <article className="premium-card p-6" key={item.question}>
-              <h3 className="text-lg font-black">{item.question}</h3>
+            <article className="premium-card min-w-0 p-5 sm:p-6" key={item.question}>
+              <h3 className="text-lg font-black leading-tight">{item.question}</h3>
               <p className="mt-3 text-sm leading-6 text-[var(--color-metal-gray)]">{item.answer}</p>
             </article>
           ))}
