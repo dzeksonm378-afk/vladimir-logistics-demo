@@ -1,0 +1,277 @@
+@import "tailwindcss";
+
+:root {
+  --color-graphite: #151a1f;
+  --color-graphite-soft: #1d242b;
+  --color-deep-steel: #27313a;
+  --color-metal-gray: #6f7a84;
+  --color-light-gray: #eef1f4;
+  --color-surface: #f7f8fa;
+  --color-surface-strong: #f1f3f5;
+  --color-white: #ffffff;
+  --color-accent: #f5a524;
+  --color-accent-dark: #e39414;
+  --color-accent-soft: #fff4db;
+  --color-border: #d9dee3;
+  --color-border-strong: #c6cdd4;
+  --shadow-card: 0 18px 50px rgb(21 26 31 / 0.08);
+  --shadow-soft: 0 10px 30px rgb(21 26 31 / 0.07);
+  --radius-card: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-surface);
+  color: var(--color-graphite);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    linear-gradient(180deg, rgb(247 248 250 / 0.72), rgb(255 255 255 / 0.96) 34rem),
+    var(--color-surface);
+  color: var(--color-graphite);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-graphite);
+}
+
+:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-accent) 78%, white);
+  outline-offset: 4px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.premium-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.premium-card-muted {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: linear-gradient(180deg, var(--color-white), var(--color-surface));
+  box-shadow: var(--shadow-soft);
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-white);
+  padding: 0.25rem 0.7rem;
+  color: var(--color-deep-steel);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.route-track {
+  --route-axis: 50%;
+  --route-start: 1.25rem;
+  --route-end: calc(100% - 1.25rem);
+  position: relative;
+  overflow: visible;
+}
+
+.route-track::after {
+  position: absolute;
+  top: var(--route-axis);
+  left: var(--route-start);
+  right: var(--route-start);
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+  content: "";
+  transform: translateY(-50%) scaleX(0.08);
+  transform-origin: left center;
+  animation: route-marker 12s ease-in-out infinite;
+}
+
+.route-marker {
+  position: absolute;
+  top: var(--route-axis);
+  left: var(--route-start);
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 2px solid var(--color-graphite);
+  border-radius: 999px;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 6px rgb(245 165 36 / 0.15);
+  transform: translate(-50%, -50%);
+  animation: route-dot 12s ease-in-out infinite;
+}
+
+.network-marker {
+  position: absolute;
+  top: var(--route-axis);
+  left: var(--route-start);
+  width: 1.35rem;
+  height: 0.75rem;
+  border-radius: 999px;
+  background: var(--color-accent);
+  box-shadow: 0 10px 28px rgb(245 165 36 / 0.25);
+  transform: translate(-50%, -50%);
+  animation: network-cargo 14s ease-in-out infinite;
+}
+
+.network-marker::after {
+  position: absolute;
+  right: -0.3rem;
+  top: 50%;
+  width: 0;
+  height: 0;
+  border-bottom: 0.28rem solid transparent;
+  border-left: 0.38rem solid var(--color-accent);
+  border-top: 0.28rem solid transparent;
+  content: "";
+  transform: translateY(-50%);
+}
+
+.progress-fill {
+  transform-origin: left center;
+  animation: progress-fill 10s ease-in-out infinite;
+}
+
+.status-pulse {
+  animation: status-pulse 3.8s ease-in-out infinite;
+}
+
+.status-pulse:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.status-pulse:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+.status-pulse:nth-child(4) {
+  animation-delay: 0.9s;
+}
+
+@keyframes route-marker {
+  0%,
+  12% {
+    transform: translateY(-50%) scaleX(0.08);
+  }
+  50% {
+    transform: translateY(-50%) scaleX(0.58);
+  }
+  88%,
+  100% {
+    transform: translateY(-50%) scaleX(0.94);
+  }
+}
+
+@keyframes route-dot {
+  0%,
+  12% {
+    left: var(--route-start);
+  }
+  50% {
+    left: 52%;
+  }
+  88%,
+  100% {
+    left: var(--route-end);
+  }
+}
+
+@keyframes network-cargo {
+  0%,
+  10% {
+    left: var(--route-start);
+  }
+  45% {
+    left: 48%;
+  }
+  80%,
+  100% {
+    left: var(--route-end);
+  }
+}
+
+@keyframes progress-fill {
+  0%,
+  18% {
+    transform: scaleX(0.18);
+  }
+  52% {
+    transform: scaleX(0.64);
+  }
+  84%,
+  100% {
+    transform: scaleX(0.92);
+  }
+}
+
+@keyframes status-pulse {
+  0%,
+  100% {
+    border-color: var(--color-border);
+    box-shadow: none;
+  }
+  45% {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 5px rgb(245 165 36 / 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .route-track::after,
+  .route-marker,
+  .network-marker,
+  .progress-fill,
+  .status-pulse {
+    animation: none !important;
+  }
+
+  .route-track::after {
+    transform: translateY(-50%) scaleX(0.82);
+  }
+
+  .route-marker,
+  .network-marker {
+    left: var(--route-end);
+  }
+
+  .progress-fill {
+    transform: scaleX(0.82);
+  }
+}
